@@ -1,0 +1,49 @@
+# Phase 1 Backend Project Structure
+
+```text
+backend/
+  alembic/
+    versions/
+    env.py
+    script.py.mako
+  app/
+    agents/
+    api/
+      v1/
+        decision_engine.py
+        ingestion.py
+        router.py
+    core/
+      celery_app.py
+      config.py
+    db/
+      base.py
+      session.py
+    integrations/
+    models/
+      action_item.py
+      employee.py
+      escalation_log.py
+      meeting.py
+      transcript_segment.py
+      verification_log.py
+    repositories/
+      action_items.py
+      meetings.py
+      transcripts.py
+    schemas/
+      decision_engine.py
+      extraction.py
+      transcript.py
+    services/
+      decision_engine.py
+      whisperx_ingestion.py
+    tasks/
+      decision_engine.py
+      ingestion.py
+    main.py
+  alembic.ini
+  requirements.txt
+```
+
+The Phase 1 implementation intentionally focuses on the backend foundation. The empty package folders are reserved for the phase-by-phase agents, integrations, repositories, API routes, and Celery tasks.
